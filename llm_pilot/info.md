@@ -44,11 +44,9 @@ After that the main issue was the model drifting away from where the script was.
 
 Overall, my training approach was as follows: initially train the model with a bunch of landings in calm and turbulent weather with the data generated from the script, then train it further using DAgger. From here, I am trying to get the model to generalize the landing a bit more. My first model was able to land at new airports 20-30% of the time, and I now have the number up to about 50%, but it still isn't ideal. The main issue I am facing is just data. Getting one flight takes about 3-5 minutes and then testing it once is about the same amount of time. Generally, RL frameworks have many instances running at once which my computer simply cannot handle. Additionally, I think creating a neural network from scratch would be better than using a pretrained LLM, but LLMs are cooler and I think with enough compute, I can make an LLM fly just as well as a human on X-plane.
 
-## Model and MCP
-To access the model: https://huggingface.co/Arnavldk/SmolVLM-256M-Instruct_Pilot_1/commit/1508aeb2a8737a34ceec06c83e5902b20ec890dd
+## Model, MCP and Flight Recordings
 
-To access the MCP: https://github.com/arnav-jain1/xplane-pilot-mcp
-
-Full video of OpenAI landings: https://youtu.be/AahhuH5slAk 
-
-Full video of my model landings: https://youtu.be/qbabuZ1srwU 
+- [Download my trained model on Hugging Face](https://huggingface.co/Arnavldk/SmolVLM-256M-Instruct_Pilot_1)
+- [Access the X-Plane Pilot MCP on GitHub](https://github.com/arnav-jain1/xplane-pilot-mcp)
+- [Watch all OpenAI model landing attempts](https://youtu.be/AahhuH5slAk)
+- [Watch my local model land at three different airports](https://youtu.be/qbabuZ1srwU)
